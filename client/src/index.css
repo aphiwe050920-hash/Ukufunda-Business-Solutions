@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+/* Any other custom styles MUST go below these two lines */
+
+html {
+  scroll-behavior: smooth;
+}
