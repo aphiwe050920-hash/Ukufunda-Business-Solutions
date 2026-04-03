@@ -31,7 +31,7 @@ const Founder = () => {
               
               <div className="absolute bottom-6 left-6">
                 <a 
-                  href="https://www.linkedin.com/in/meriska-pillay-61616117/" 
+                  href="https://www.linkedin.com/in/meriska-pillay-ukufundabiz" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white/90 backdrop-blur-md p-3 rounded-xl shadow-lg text-ukufundaGrey hover:text-ukufundaOrange transition-all flex items-center gap-2 font-bold text-sm active:scale-95"
